@@ -1,0 +1,698 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg, #121212, #1e1e1e);
+    color: #eee;
+  }
+
+  header {
+    background: url('https://images.unsplash.com/photo-1554284126-aa88f22d8b74?auto=format&fit=crop&w=1500&q=80') no-repeat center center/cover;
+    color: #fff;
+    padding: 100px 20px;
+    text-align: center;
+    animation: fadeIn 2s ease-in-out;
+  }
+
+  header h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+  }
+
+  header p {
+    font-size: 1.4rem;
+    color: #ccc;
+  }
+
+  nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background: #000;
+    padding: 15px 0;
+  }
+
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+  }
+
+  nav a:hover {
+    color: #ffcc00;
+  }
+
+  section {
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+  }
+
+  .card {
+    background: #1c1c1c;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+    transition: transform 0.3s;
+  }
+
+  .card:hover {
+    transform: translateY(-8px);
+  }
+
+  .card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+  }
+
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: #999;
+  }
+
+  #workouts {
+    padding: 60px 20px;
+    background: #111;
+    color: #fff;
+    text-align: center;
+  }
+
+  #workouts h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+  }
+
+  #workouts p {
+    font-size: 1.2rem;
+    color: #aaa;
+    margin-bottom: 40px;
+  }
+
+  .workout-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .workout-card {
+    background: #1c1c1c;
+    border-radius: 15px;
+    padding: 20px;
+    transition: transform 0.3s ease;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+  }
+
+  .workout-card:hover {
+    transform: translateY(-10px);
+  }
+
+  .workout-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+  }
+
+  .workout-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: #ffcc00;
+  }
+
+  .workout-card p {
+    font-size: 1rem;
+    color: #ccc;
+  }
+
+  .learn-more-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 18px;
+    background-color: #ffcc00;
+    color: #000;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background 0.3s ease;
+  }
+  
+  .learn-more-btn:hover {
+    background-color: #e6b800;
+  }
+  
+
+  form {
+    background: #1c1c1c;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    margin-top: 30px;
+  }
+
+  form input, form select, form textarea, form button {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 8px;
+    background: #333;
+    color: #eee;
+    font-size: 1rem;
+  }
+
+  form button {
+    background-color: #ffcc00;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+
+  form button:hover {
+    background-color: #e6b800;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  #strength-training {
+    background-color: #0d0d0d;
+    color: #fff;
+    padding: 60px 20px;
+  }
+
+  #strength-training .container {
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  #strength-training h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+  }
+
+  .intro {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 40px;
+  }
+
+  .strength-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .strength-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+  }
+
+  .strength-info {
+    flex: 1;
+    min-width: 280px;
+  }
+
+  .strength-info h3 {
+    font-size: 1.4rem;
+    color: #ffcc00;
+    margin-bottom: 10px;
+  }
+
+  .strength-info ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+  }
+
+  .strength-info ul li {
+    background: #1a1a1a;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    transition: background 0.3s;
+  }
+
+  .strength-info ul li:hover {
+    background: #2a2a2a;
+  }
+
+  .strength-info p {
+    color: #ccc;
+    line-height: 1.6;
+    font-size: 1rem;
+  }
+
+  @media (max-width: 768px) {
+    .strength-content {
+      flex-direction: column;
+    }
+  }
+
+  #hypertrophy-training {
+    background-color: #111;
+    color: #fff;
+    padding: 60px 20px;
+  }
+
+  #hypertrophy-training .container {
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  #hypertrophy-training h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+  }
+
+  #hypertrophy-training .intro {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 40px;
+  }
+
+  .hypertrophy-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hypertrophy-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+  }
+
+  .hypertrophy-info {
+    flex: 1;
+    min-width: 280px;
+  }
+
+  .hypertrophy-info h3 {
+    font-size: 1.4rem;
+    color: #ff6666;
+    margin-bottom: 10px;
+  }
+
+  .hypertrophy-info ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+  }
+
+  .hypertrophy-info ul li {
+    background: #1a1a1a;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    transition: background 0.3s;
+  }
+
+  .hypertrophy-info ul li:hover {
+    background: #2a2a2a;
+  }
+
+  .hypertrophy-info p {
+    color: #ccc;
+    line-height: 1.6;
+    font-size: 1rem;
+  }
+
+  @media (max-width: 768px) {
+    .hypertrophy-content {
+      flex-direction: column;
+    }
+  }
+
+  #endurance-training {
+    background-color: #080808;
+    color: #f8f8f8;
+    padding: 60px 20px;
+  }
+
+  #endurance-training .container {
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  #endurance-training h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+  }
+
+  #endurance-training .intro {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 40px;
+  }
+
+  .endurance-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .endurance-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+  }
+
+  .endurance-info {
+    flex: 1;
+    min-width: 280px;
+  }
+
+  .endurance-info h3 {
+    font-size: 1.4rem;
+    color: #00cc99;
+    margin-bottom: 10px;
+  }
+
+  .endurance-info ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+  }
+
+  .endurance-info ul li {
+    background: #1c1c1c;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    transition: background 0.3s;
+  }
+
+  .endurance-info ul li:hover {
+    background: #2a2a2a;
+  }
+
+  .endurance-info p {
+    color: #ccc;
+    line-height: 1.6;
+    font-size: 1rem;
+  }
+
+  @media (max-width: 768px) {
+    .endurance-content {
+      flex-direction: column;
+    }
+  }
+
+  #fat-loss-training {
+    background-color: #0a0a0a;
+    color: #ffffff;
+    padding: 60px 20px;
+  }
+
+  #fat-loss-training .container {
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  #fat-loss-training h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+  }
+
+  #fat-loss-training .intro {
+    text-align: center;
+    color: #999;
+    margin-bottom: 40px;
+  }
+
+  .fatloss-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .fatloss-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+  }
+
+  .fatloss-info {
+    flex: 1;
+    min-width: 280px;
+  }
+
+  .fatloss-info h3 {
+    font-size: 1.4rem;
+    color: #ff4444;
+    margin-bottom: 10px;
+  }
+
+  .fatloss-info ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+  }
+
+  .fatloss-info ul li {
+    background: #1a1a1a;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    transition: background 0.3s;
+  }
+
+  .fatloss-info ul li:hover {
+    background: #2a2a2a;
+  }
+
+  .fatloss-info p {
+    color: #ccc;
+    line-height: 1.6;
+    font-size: 1rem;
+  }
+
+  @media (max-width: 768px) {
+    .fatloss-content {
+      flex-direction: column;
+    }
+  }
+
+  #meal-types {
+    background-color: #101010;
+    color: #f9f9f9;
+    padding: 60px 20px;
+  }
+
+  #meal-types .container {
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+  }
+
+  #meal-types h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+  }
+
+  #meal-types .intro {
+    color: #aaa;
+    margin-bottom: 40px;
+    font-size: 1rem;
+  }
+
+  .meal-type-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+  }
+
+  .meal-box {
+    background-color: #1c1c1c;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease;
+    text-align: left;
+  }
+
+  .meal-box:hover {
+    transform: translateY(-5px);
+  }
+
+  .meal-box h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+  }
+
+  .vegan h3 {
+    color: #66ff66;
+  }
+
+  .vegetarian h3 {
+    color: #ffcc00;
+  }
+
+  .nonveg h3 {
+    color: #ff6666;
+  }
+
+  .meal-box ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .meal-box ul li {
+    padding: 10px 0;
+    border-bottom: 1px solid #333;
+    color: #ccc;
+    font-size: 1rem;
+  }
+
+  .meal-box ul li:last-child {
+    border-bottom: none;
+  }
+
+  @media (max-width: 768px) {
+    .meal-box {
+      text-align: center;
+    }
+  }
+
+  #workout-videos {
+    background-color: #0f0f0f;
+    color: #fff;
+    padding: 60px 20px;
+  }
+
+  #workout-videos .container {
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+  }
+
+  #workout-videos h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+  }
+
+  #workout-videos .intro {
+    color: #aaa;
+    margin-bottom: 40px;
+  }
+
+  .video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+  }
+
+  .video-box {
+    background: #1a1a1a;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease;
+  }
+
+  .video-box:hover {
+    transform: translateY(-5px);
+  }
+
+  .video-box iframe {
+    width: 100%;
+    height: 200px;
+    border-radius: 8px;
+  }
+
+  .video-box h4 {
+    margin-top: 12px;
+    color: #00cc99;
+    font-size: 1.1rem;
+  }
+
+  @media (max-width: 768px) {
+    .video-box iframe {
+      height: 180px;
+    }
+  }
+
+  #main-header {
+    background: #0a0a0a;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .site-logo {
+    max-width: 140px;
+    height: auto;
+    border-radius: 10px;
+  }
+  
+  .nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+  }
+  
+  .nav-menu li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: color 0.3s;
+  }
+  
+  .nav-menu li a:hover {
+    color: #00cc99;
+  }
+
+  .support-info {
+    margin-top: 40px;
+    text-align: center;
+  }
+  
+  .support-info h3 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  .support-info p {
+    color: #666;
+    margin: 6px 0;
+  }

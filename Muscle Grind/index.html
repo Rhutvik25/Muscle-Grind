@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muscle Grind</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link  href="D:\Muscle Grind\style.css" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>Muscle Grind</h1>
+    <p>Fuel your passion. Build your strength. Shape your life.</p>
+  </header>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#workouts">Workouts</a>
+    <a href="#meals">Meals</a>
+    <a href="#userform">User Info</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome to Muscle Grind</h2>
+    <p>Transform your lifestyle with our expert-guided fitness and nutrition plans tailored for real results.</p>
+    <div class="grid">
+      <div class="card">
+        <img src="D:\Muscle Grind\Images\Power Workout.webp" alt="Workout" />
+        <h3>Power Workouts</h3>
+        <p>Achieve peak performance with dynamic, proven training strategies.</p>
+      </div>
+      <div class="card">
+        <img src="D:\Muscle Grind\Images\Nutrition Meals.jpg" alt="Meals" />
+        <h3>Nutrition Plans</h3>
+        <p>Fuel your body with personalized meals to match your fitness journey.</p>
+      </div>  
+      <div class="card">
+        <img src="D:\Muscle Grind\Images\Community and Support.jpg" alt="Motivation" />
+        <h3>Community & Support</h3>
+        <p>Connect with others who share your grind and never lose your motivation.</p>
+      </div>
+    </div>
+  </section>
+
+  
+<section id="workouts">
+    <h2>Workout Routines</h2>
+    <p>Explore our curated workout plans for different fitness goals.</p>
+  
+    <div class="workout-grid">
+      <div class="workout-card">
+        <img src="D:\Muscle Grind\Images\Strenth Training Banner.jpg" alt="Strength Training">
+        <h3>Strength Training</h3>
+        <p>Boost your power with compound lifts and low-rep programs.</p>
+        <a href="#strength-training" class="learn-more-btn">Explore</a>
+      </div>
+      <div class="workout-card">
+        <img src="D:\Muscle Grind\Images\Saket Gokhale.jpg" alt="Hypertrophy">
+        <h3>Hypertrophy</h3>
+        <p>Build lean muscle mass using high-volume resistance training.</p>
+        <a href="#hypertrophy-training" class="learn-more-btn">Explore</a>
+      </div>
+      <div class="workout-card">
+        <img src="D:\Muscle Grind\Images\Endurance Banner.jpg" alt="Endurance Training">
+        <h3>Endurance</h3>
+        <p>Enhance your stamina with full-body cardio and circuits.</p>
+        <a href="#endurance-training" class="learn-more-btn">Explore</a>
+      </div>
+      <div class="workout-card">
+        <img src="D:\Muscle Grind\Images\Fat-loss Banner.jpg" alt="Fat Loss">
+        <h3>Fat Loss</h3>
+        <p>Burn fat fast with HIIT and high-intensity metabolic workouts.</p>
+        <a href="#fat-loss-training" class="learn-more-btn">Explore</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="meals">
+    <div class="container">
+      <h2>Meal Plans by Type</h2>
+      <p class="intro">Choose from our curated nutrition plans based on your dietary preference.</p>
+  
+      <div class="meal-type-grid">
+        <!-- Vegan -->
+        <div class="meal-box vegan">
+          <h3>🌱 Vegan</h3>
+          <ul>
+            <li>🍓 Smoothie Bowl + Chia Seeds</li>
+            <li>🥗 Lentil Salad + Avocado</li>
+            <li>🍠 Sweet Potato + Chickpeas</li>
+            <li>🥜 Tofu Stir Fry + Brown Rice</li>
+          </ul>
+        </div>
+  
+        <!-- Vegetarian -->
+        <div class="meal-box vegetarian">
+          <h3>🥬 Vegetarian</h3>
+          <ul>
+            <li>🍳 Paneer Wrap + Greens</li>
+            <li>🥣 Greek Yogurt Parfait</li>
+            <li>🥗 Veggie Omelette + Whole Wheat Toast</li>
+            <li>🧀 Cottage Cheese Salad + Nuts</li>
+          </ul>
+        </div>
+  
+        <!-- Non-Vegetarian -->
+        <div class="meal-box nonveg">
+          <h3>🍗 Non-Vegetarian</h3>
+          <ul>
+            <li>🥚 Boiled Eggs + Oats</li>
+            <li>🍗 Grilled Chicken Bowl</li>
+            <li>🐟 Tuna Salad + Quinoa</li>
+            <li>🍖 Turkey Wrap + Leafy Greens</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Workout Section End -->
+  <section id="userform">
+    <h2>Get Personalized Guidance</h2>
+    <p>Fill in your details to receive a plan tailored just for you.</p>
+    <form onsubmit="handleUserForm(event)">
+      <input type="text" id="username" placeholder="Your Name" required />
+      <input type="number" id="height" placeholder="Height (cm)" required />
+      <input type="number" id="weight" placeholder="Weight (kg)" required />
+      <select id="goal" required>
+        <option value="">Select Your Goal</option>
+        <option value="muscle_gain">Muscle Gain</option>
+        <option value="fat_loss">Fat Loss</option>
+        <option value="maintenance">Maintenance</option>
+      </select> 
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <section id="strength-training">
+    <div class="container">
+      <h2>Strength Training</h2>
+      <p class="intro">Build raw power with compound lifts and progressive overload methods.</p>
+  
+      <div class="strength-content">
+        <div class="strength-image">
+          <img src="D:\Muscle Grind\Images\Strength training.jpg" alt="Strength Training">
+        </div>
+        <div class="strength-info">
+          <h3>Key Exercises</h3>
+          <ul>
+            <li>🟩 Barbell Squats</li>
+            <li>🟩 Deadlifts</li>
+            <li>🟩 Bench Press</li>
+            <li>🟩 Overhead Press</li>
+            <li>🟩 Barbell Rows</li>
+          </ul>
+          <h3>Training Tips</h3>
+          <p>
+            - Focus on heavy, low-rep sets (3-6 reps). <br>
+            - Rest 2–3 minutes between sets. <br>
+            - Train 3–4x per week on a split routine. <br>
+            - Prioritize form and recovery.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hypertrophy-training">
+    <div class="container">
+      <h2>Hypertrophy Training</h2>
+      <p class="intro">Maximize muscle growth with volume-focused workouts and proper recovery.</p>
+  
+      <div class="hypertrophy-content">
+        <div class="hypertrophy-image">
+          <img src="D:\Muscle Grind\Images\Hypertrophy Training.jpg" alt="Hypertrophy Training">
+        </div>
+        <div class="hypertrophy-info">
+          <h3>Target Exercises</h3>
+          <ul>
+            <li>💪 Dumbbell Chest Press</li>
+            <li>💪 Cable Flys</li>
+            <li>💪 Bulgarian Split Squats</li>
+            <li>💪 Lat Pulldowns</li>
+            <li>💪 Triceps Pushdowns</li>
+          </ul>
+          <h3>Training Tips</h3>
+          <p>
+            - Aim for 3–4 sets of 8–12 reps per exercise. <br>
+            - Rest 60–90 seconds between sets. <br>
+            - Train each muscle group 2x per week. <br>
+            - Focus on mind-muscle connection and controlled reps.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="endurance-training">
+    <div class="container">
+      <h2>Endurance Training</h2>
+      <p class="intro">Boost stamina, heart health, and muscular endurance with high-intensity routines.</p>
+  
+      <div class="endurance-content">
+        <div class="endurance-image">
+          <img src="D:\Muscle Grind\Images\Endurance training.jpg" alt="Endurance Training">
+        </div>
+        <div class="endurance-info">
+          <h3>Core Endurance Workouts</h3>
+          <ul>
+            <li>🏃 Interval Running</li>
+            <li>⛹️ Circuit Training</li>
+            <li>🚴 Spin Classes</li>
+            <li>🧘 HIIT + Core Work</li>
+            <li>⏱️ Tabata Sessions</li>
+          </ul>
+          <h3>Training Tips</h3>
+          <p>
+            - Keep sessions 20–45 minutes, 3–5x per week. <br>
+            - Prioritize intensity over duration. <br>
+            - Combine resistance & cardio for full-body output. <br>
+            - Stay hydrated and fuel with complex carbs.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fat-loss-training">
+    <div class="container">
+      <h2>Fat Loss Training</h2>
+      <p class="intro">Burn calories and sculpt lean muscle with a mix of cardio, HIIT, and functional moves.</p>
+  
+      <div class="fatloss-content">
+        <div class="fatloss-image">
+          <img src="D:\Muscle Grind\Images\Fat-loss Training.jpg" alt="Fat Loss Workout">
+        </div>
+        <div class="fatloss-info">
+          <h3>Best Fat-Burning Workouts</h3>
+          <ul>
+            <li>🔥 High-Intensity Interval Training (HIIT)</li>
+            <li>🔥 Bodyweight Circuits</li>
+            <li>🔥 Jump Rope + Core</li>
+            <li>🔥 Kettlebell Swings</li>
+            <li>🔥 Fasted Cardio</li>
+          </ul>
+          <h3>Training Tips</h3>
+          <p>
+            - Combine strength with cardio for max effect. <br>
+            - Stay in a caloric deficit. <br>
+            - Aim for 30–45 minute sessions, 4–5x per week. <br>
+            - Monitor heart rate for fat-burning zones (60–75% max HR).
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="workout-videos">
+    <div class="container">
+      <h2>Workout Videos</h2>
+      <p class="intro">Follow along with guided workouts for strength, fat loss, and endurance.</p>
+  
+      <div class="video-grid">
+        
+        <div class="video-box">
+          <iframe width="1690" height="611" src="https://www.youtube.com/embed/dPb9JxFMuuE" title="The 💯 Chest Workout (MOST EFFECTIVE!)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <h4>Chest Workout</h4>
+        </div>
+  
+        <div class="video-box">
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/w1eQ67dLsgA?si=bGrllpno-_Fwu--S" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <h4>Back Workout</h4>
+        </div>
+  
+        <div class="video-box">
+          <iframe width="1690" height="611" src="https://www.youtube.com/embed/KdX2kh4m5Tk" title="CBUM OLYMPIA PREP BEGINS | LEG DAY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <h4>Leg Workout</h4>
+        </div>
+
+        <div class="video-box">
+          <iframe width="1690" height="611" src="https://www.youtube.com/embed/FPb52-VLCVc" title="All YOU need for Boulder Shoulders!" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <h4>Shoulder Workout</h4>
+        </div>
+
+        <div class="video-box">
+          <iframe width="1690" height="611" src="https://www.youtube.com/embed/PmVJG42WJp0" title="High Volume Arm Workout" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <h4>Arms Workout</h4>
+        </div>
+
+        <div class="video-box">
+          <iframe width="1690" height="611" src="https://www.youtube.com/embed/Tn-XvYG9x7w" title="Get Abs In 60 Days (Using Science)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <h4>Core Workout</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>We'd love to hear from you. Fill out the form below to get in touch with the Muscle Grind team.</p>
+    <form  action="https://formspree.io/f/xzzreydk" method="post">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    
+
+    <div class="support-info">
+      <h3>Support Details</h3>
+      <p><strong>Email:</strong> support@musclegrind.com</p>
+      <p><strong>Phone:</strong> +91 9987748213</p>
+      <p><strong>Address:</strong> 101 Fitness Lane, Muscle City, MG 2025</p>
+    </div>
+  </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Muscle Grind. All rights reserved.</p>
+  </footer>
+  <script src="D:\Muscle Grind\script.js"></script>
+</body>
+</html>
